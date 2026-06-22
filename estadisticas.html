@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estadisticas de Empleados</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Estadisticas de Empleados</h1>
+        <div class="nav-buttons">
+            <button id="volverRegistroBtn" class="btn btn-info">Volver al Registro</button>
+            <button id="refrescarBtn" class="btn btn-primary">Refrescar Datos</button>
+        </div>
+        <section class="section">
+            <h2>Lista de Empleados Registrados</h2>
+            <div class="list-container">
+                <ul id="listaEmpleados"></ul>
+            </div>
+        </section>
+        <section class="section">
+            <h2>Estadisticas</h2>
+            <div class="stats-container">
+                <p><strong>Promedio de edades:</strong> <span id="promedioEdades">0</span> años</p>
+                <p><strong>Total de empleados:</strong> <span id="totalEmpleados">0</span></p>
+            </div>
+        </section>
+    </div>
+    <script src="js/estadisticas.js"></script>
+</body>
+</html>

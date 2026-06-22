@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Empleados</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Registro de Empleados</h1>
+        <div class="nav-buttons">
+            <button id="verEstadisticasBtn" class="btn btn-info">Ver Estadisticas</button>
+        </div>
+        <section class="section">
+            <h2>Gestion de Departamentos</h2>
+            <div class="form-group">
+                <input type="text" id="departamentoInput" placeholder="Ej: Recursos Humanos, TI, Ventas..." class="input-field">
+                <button id="agregarDepartamentoBtn" class="btn btn-primary">Agregar Departamento</button>
+            </div>
+            <div class="list-container">
+                <h3>Departamentos registrados:</h3>
+                <ul id="listaDepartamentos"></ul>
+            </div>
+        </section>
+        <section class="section">
+            <h2>Registro de Empleados</h2>
+            <form id="empleadoForm">
+                <div class="form-group">
+                    <label for="numEmpleado">Numero de empleado *</label>
+                    <input type="text" id="numEmpleado" name="numEmpleado" class="input-field" required>
+                    <small class="error-message" id="errorNumEmpleado"></small>
+                </div>
+                <div class="form-group">
+                    <label for="nombre">Nombre *</label>
+                    <input type="text" id="nombre" name="nombre" class="input-field" required>
+                    <small class="error-message" id="errorNombre"></small>
+                </div>
+                <div class="form-group">
+                    <label for="apellido">Apellido *</label>
+                    <input type="text" id="apellido" name="apellido" class="input-field" required>
+                    <small class="error-message" id="errorApellido"></small>
+                </div>
+                <div class="form-group">
+                    <label for="edad">Edad * (18-65 años)</label>
+                    <input type="number" id="edad" name="edad" class="input-field" min="18" max="65" required>
+                    <small class="error-message" id="errorEdad"></small>
+                </div>
+                <div class="form-group">
+                    <label for="antiguedad">Años de antigüedad * (0-40 años)</label>
+                    <input type="number" id="antiguedad" name="antiguedad" class="input-field" min="0" max="40" required>
+                    <small class="error-message" id="errorAntiguedad"></small>
+                </div>
+                <button type="submit" class="btn btn-success">Registrar Empleado</button>
+            </form>
+        </section>
+    </div>
+    <script src="js/registro.js"></script>
+</body>
+</html>
